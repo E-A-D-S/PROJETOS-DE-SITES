@@ -41,8 +41,8 @@ CREATE TABLE `cadastro_cliente` (
 --
 
 INSERT INTO `cadastro_cliente` (`CPF`, `NOME`, `TELEFONE`, `EMAIL`, `ENDERECO`) VALUES
-('03918279014', 'Carolina Faleiro', 995397025, 'carolinafaleiro8@gmail.com', 'jose batista anjolin'),
-('55896523524', 'Juliana Gojild Silva', 2147483647, 'juliana.kilosa@hotmail.com', 'Centro');
+('00000000001', 'Cliente Exemplo Um', 51900000001, 'cliente1@exemplo.com', 'Rua Exemplo, 100'),
+('00000000002', 'Cliente Exemplo Dois', 51900000002, 'cliente2@exemplo.com', 'Avenida Modelo, 200');
 
 -- --------------------------------------------------------
 
